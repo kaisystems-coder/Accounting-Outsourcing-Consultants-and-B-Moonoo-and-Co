@@ -1,0 +1,17 @@
+# Local dev tooling (not part of the site)
+serve.mjs
+screenshot.mjs
+shot.mjs
+navshot.mjs
+*.log
+
+# Screenshots & scratch
+temporary screenshots/
+temporary_screenshots/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+node_modules/
